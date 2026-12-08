@@ -1,0 +1,49 @@
+
+running 1 test
+LOCAL POSITIVE initialize_vault passed
+LOCAL POSITIVE ensure_token_accounts passed
+LOCAL POSITIVE ensure_token_accounts passed
+LOCAL POSITIVE create_invoice_r1 passed
+LOCAL POSITIVE approve_r1_payer passed
+LOCAL POSITIVE approve_r1_recipient passed
+LOCAL POSITIVE revise_r2 passed
+LOCAL NEGATIVE stale_r1_simulation rejected
+LOCAL POSITIVE approve_r2_payer passed
+LOCAL POSITIVE approve_r2_recipient passed
+LOCAL POSITIVE fund_exact_revised_amount passed
+LOCAL POSITIVE pay_r2 passed
+LOCAL NEGATIVE duplicate_r2_simulation rejected
+LOCAL EXACT DELTA: payer -1255000, recipient +1255000, vault remaining 0; no public chain transactions
+test js_canonical_plan_executes_with_actual_sbf_and_spl ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+
+warning: unexpected `cfg` condition value: `solana`
+ --> src/lib.rs:7:1
+  |
+7 | #[program]
+  | ^^^^^^^^^^
+  |
+  = note: expected values for `target_os` are: `aix`, `amdhsa`, `android`, `cuda`, `cygwin`, `dragonfly`, `emscripten`, `espidf`, `freebsd`, `fuchsia`, `haiku`, `helenos`, `hermit`, `horizon`, `hurd`, `illumos`, `ios`, `l4re`, `linux`, `lynxos178`, `macos`, `managarm`, `motor`, `netbsd`, `none`, `nto`, `nuttx`, `openbsd`, `psp`, `psx`, `qnx`, `qurt`, `redox`, `rtems`, and `solaris` and 15 more
+  = note: using a cfg inside a macro will use the cfgs from the destination crate and not the ones from the defining crate
+  = help: try referring to `$crate::custom_heap_default` crate for guidance on how handle this unexpected cfg
+  = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+  = note: `#[warn(unexpected_cfgs)]` on by default
+  = note: this warning originates in the macro `$crate::custom_heap_default` which comes from the expansion of the attribute macro `program` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: unexpected `cfg` condition value: `solana`
+ --> src/lib.rs:7:1
+  |
+7 | #[program]
+  | ^^^^^^^^^^
+  |
+  = note: expected values for `target_os` are: `aix`, `amdhsa`, `android`, `cuda`, `cygwin`, `dragonfly`, `emscripten`, `espidf`, `freebsd`, `fuchsia`, `haiku`, `helenos`, `hermit`, `horizon`, `hurd`, `illumos`, `ios`, `l4re`, `linux`, `lynxos178`, `macos`, `managarm`, `motor`, `netbsd`, `none`, `nto`, `nuttx`, `openbsd`, `psp`, `psx`, `qnx`, `qurt`, `redox`, `rtems`, and `solaris` and 15 more
+  = note: using a cfg inside a macro will use the cfgs from the destination crate and not the ones from the defining crate
+  = help: try referring to `$crate::custom_panic_default` crate for guidance on how handle this unexpected cfg
+  = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+  = note: this warning originates in the macro `$crate::custom_panic_default` which comes from the expansion of the attribute macro `program` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: `payeelock` (lib) generated 2 warnings
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.59s
+     Running tests/js_plan_flow.rs (target/debug/deps/js_plan_flow-160f882594f50b49)

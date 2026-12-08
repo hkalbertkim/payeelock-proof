@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "runtime": "Local LiteSVM with actual pinned SBF, SPL and ATA programs",
+  "publicChain": false,
+  "signature": null,
+  "startedAt": "2026-12-08T03:06:51.609Z",
+  "completedAt": "2026-12-08T03:06:52.552Z",
+  "release": {
+    "binaryBytes": 301736,
+    "binarySha256": "2d8415550fe7a4c76fde2c6777e0a855002e4226b57f9979e9db438194bc9032"
+  },
+  "programId": "58QdqM4FGRad87eAHw1U5rSnyQp1EcKA3d9TKhXbkcGd",
+  "invoiceId": "5ce6f1c20dc6ae7baa8328347892a1c05b81528e496d461ae2003a9096d46121",
+  "invoiceAddress": "9EcnL6gYxP6NeaNJLzNkWQ8XySTQU1MRj7vzzCEbK3qi",
+  "documentHashes": [
+    {
+      "revision": "1",
+      "documentHash": "dd08bb4cd7523317fa270875b5d84d32d81377b5af38bb73ca37f54fb2aa52fd",
+      "termsHash": "54f97223d93f049f329dff87c26571dae5f43458759ac7fba4c965aa9b26ac05"
+    },
+    {
+      "revision": "2",
+      "documentHash": "960e37bd110227b05949c771614e6c323de4a3463d31a22403a437925bdcb005",
+      "termsHash": "1f12003fbe1310280e620c08652a0a0165ed752e6a8227c38f80e614728dd5d1"
+    }
+  ],
+  "amountR1Atomic": "1000000",
+  "amountR2Atomic": "1255000",
+  "positiveInstructions": [
+    "initialize_vault",
+    "ensure_token_accounts",
+    "ensure_token_accounts",
+    "create_invoice_r1",
+    "approve_r1_payer",
+    "approve_r1_recipient",
+    "revise_r2",
+    "approve_r2_payer",
+    "approve_r2_recipient",
+    "fund_exact_revised_amount",
+    "pay_r2"
+  ],
+  "negativeInstructions": [
+    "stale_r1_simulation",
+    "duplicate_r2_simulation"
+  ],
+  "balances": {
+    "payerDeltaAtomic": "-1255000",
+    "recipientDeltaAtomic": "1255000",
+    "vaultFinalAtomic": "0"
+  },
+  "logSha256": "01ea3968aa846f7954a7bb2c1ff740072a1cdeb1f68dde419bee7c579c6632ee",
+  "notice": "Local test execution only. No public network transaction, no USDC settlement, no actual receipt. Local documents use devnet schema only."
+}
