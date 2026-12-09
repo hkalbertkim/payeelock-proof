@@ -1,0 +1,152 @@
+{
+  "verifiedAt": "2026-12-09T05:44:53.436Z",
+  "network": "devnet",
+  "workflow": "verified-complete",
+  "transactions": [
+    {
+      "name": "create",
+      "signature": "oubEWe6SEn4ngtHoxJ2cxgCpnnW7NU5AaZ5kBynezemtiCtTn8f9zKjvBpE6WUSr43iazWb68T1HCw6XG5eJqqm",
+      "slot": 531082053,
+      "finalized": true,
+      "err": null
+    },
+    {
+      "name": "approveR1Payer",
+      "signature": "2z51ZwyR8N1vKh6KVGKvPKRGno2dMqKnx592shXsywpBrxzw6QsuXYMXX1BTMzLDs1sKMVBsyqZM2bvwexbhJL8R",
+      "slot": 531082059,
+      "finalized": true,
+      "err": null
+    },
+    {
+      "name": "approveR1Recipient",
+      "signature": "32ZYDuGTEqiZpPubebFz3Cjanq3DdogogU37ME2iTfaJyA9T8DT78z5ncEsJJTh6FhasYZvyc7u5W2AgwfhV9NGo",
+      "slot": 531082063,
+      "finalized": true,
+      "err": null
+    },
+    {
+      "name": "revise",
+      "signature": "277w8Q4YKVafxX6PB1whZiLTBXjC2B5mPFMFmTPm7jf4JpQ3YBKMSju4fJryT8xiJrSEbXi5Z7FoWXFCPSkRc9uF",
+      "slot": 531082069,
+      "finalized": true,
+      "err": null
+    },
+    {
+      "name": "approveR2Payer",
+      "signature": "3k95LsTZuo18tSsnT5hYRmMM1XHrnob7XpCgHZ2acJrs6t9fEhTW8kghnLH4XZCXAjVXqZF3cDeamNJzyijnRXN6",
+      "slot": 531082093,
+      "finalized": true,
+      "err": null
+    },
+    {
+      "name": "approveR2Recipient",
+      "signature": "4WCgQWLXu3qLe6yzVccfXTyLxxKMKjyEbueaXHCsY7NNKdKbVNK6wM3M5wXFUkF1fdr6Wi42c4LityEQc5baS3Jp",
+      "slot": 531082101,
+      "finalized": true,
+      "err": null
+    },
+    {
+      "name": "pay",
+      "signature": "4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W",
+      "slot": 531082108,
+      "finalized": true,
+      "err": null
+    }
+  ],
+  "receipt": {
+    "schemaVersion": 1,
+    "kind": "controlled_demo_payment_evidence",
+    "notice": "FICTIONAL DEMO — NOT A COMMERCIAL OR TAX DOCUMENT",
+    "network": "devnet",
+    "status": "finalized",
+    "programId": "58QdqM4FGRad87eAHw1U5rSnyQp1EcKA3d9TKhXbkcGd",
+    "genesis": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+    "programData": "CBrYH3fXvg2KtAm9b2JniLBuTxs8k7N4YzACNZuZnjF4",
+    "deploymentSlot": "531081717",
+    "binarySha256": "b3499200776330ee42c15a5d3a99e9de29713ed252517bb2a4526bc6bd8efa61",
+    "upgradeAuthority": "HQriuxumGrczY45BjB96S5ThcnYQ4qe2cYNRFV3Ho3mq",
+    "invoiceAddress": "58NiuDMo5bACMfuA2mjUQz5PgvjftNgAH75VD72dP8Cm",
+    "invoiceNumber": "DEMO-INV-026-20261209",
+    "invoiceId": "66a8f1083a4dd95b29bc17bfac3f7e7d80175c01a7fa16e8e45dc7353152ffb5",
+    "documentHash": "8abdfb9fd4885495980ffdca473aec220e5305aa1293c254911f05171f68178b",
+    "revision": "2",
+    "termsHash": "8f33651e48037293d768192bbeb7d854628f680ea54aeddfcd534d51234fe046",
+    "payer": "HTuRpEfpnRKP7ynwSxc1yhotQrEqe1Y83w7YsgJBEvte",
+    "recipient": "HgRQehVpupL9TepapmbLtNY9uKYThxcsFb4WoS8NExL4",
+    "recipientTokenAccount": "HwC4w9R9nDZ8HWNnNHCg5kL5gaFEfybB2hohhNtp4Uhq",
+    "mint": "28uYGpZNXjzfddHwvWZ8Wv2CJUJXuWdh4YPssZbGqq9m",
+    "asset": "Devnet test token",
+    "amountAtomic": "1255000000",
+    "decimals": 6,
+    "signature": "4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W",
+    "slot": 531082108,
+    "feeLamports": 10000,
+    "blockTime": 1796795039,
+    "balances": {
+      "source": {
+        "beforeAtomic": "1255000000",
+        "afterAtomic": "0",
+        "changeAtomic": "-1255000000"
+      },
+      "recipient": {
+        "beforeAtomic": "0",
+        "afterAtomic": "1255000000",
+        "changeAtomic": "1255000000"
+      }
+    },
+    "explorerUrl": "https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet",
+    "verifiedAt": "2026-12-09T05:44:53.325Z"
+  },
+  "negativeChecks": {
+    "staleR1": {
+      "mode": "devnet_rpc_simulation",
+      "expectedError": "StaleTerms",
+      "error": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6002
+          }
+        ]
+      },
+      "before": {
+        "source": "1255000000",
+        "recipient": "0"
+      },
+      "after": {
+        "source": "1255000000",
+        "recipient": "0"
+      },
+      "broadcast": false
+    },
+    "duplicateR2": {
+      "mode": "devnet_rpc_simulation",
+      "expectedError": "AlreadyPaid",
+      "error": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6000
+          }
+        ]
+      },
+      "before": {
+        "source": "0",
+        "recipient": "1255000000"
+      },
+      "after": {
+        "source": "0",
+        "recipient": "1255000000"
+      },
+      "broadcast": false
+    }
+  },
+  "balances": {
+    "deployer": 4235750125,
+    "payer": 28460150,
+    "payee": 0,
+    "buffer": 0
+  },
+  "mainnetTransactions": 0,
+  "publicAppLiveIntegration": false
+}
