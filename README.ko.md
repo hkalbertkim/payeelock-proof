@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="assets/logo.jpg" alt="PayeeLock" width="250" />
+<img src="assets/logo.jpg" alt="PayeeLock" width="460" />
 
-# 거래처 대금, 확인한 그대로.
+<h1 align="center">PayeeLock</h1>
+
+<h2 align="center">거래처 대금, 확인한 그대로.</h2>
 
 Solana 기반 기업 간 청구서 승인·지급 검증 프로토타입
 
-**[English](README.md) · 한국어**
+**한국어 | [English →](README.en.md)**
 
 <a href="https://payeelock.krako.xyz/"><img alt="Live sample" src="https://img.shields.io/badge/LIVE_SAMPLE-Try_PayeeLock-087F5B?style=for-the-badge"></a>
 <a href="https://hkalbertkim.github.io/payeelock-proof/devnet/"><img alt="Devnet proof" src="https://img.shields.io/badge/DEVNET-View_Proof-9945FF?style=for-the-badge"></a>
@@ -112,6 +114,6 @@ Solana 기반 기업 간 청구서 승인·지급 검증 프로토타입
 
 **PayeeLock · Built for Busan Solana Hackathon**
 
-[English](README.md) · 한국어
+한국어 | [English →](README.en.md)
 
 </div>
