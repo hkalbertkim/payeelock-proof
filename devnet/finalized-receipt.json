@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "kind": "controlled_demo_payment_evidence",
+  "notice": "FICTIONAL DEMO — NOT A COMMERCIAL OR TAX DOCUMENT",
+  "network": "devnet",
+  "status": "finalized",
+  "programId": "58QdqM4FGRad87eAHw1U5rSnyQp1EcKA3d9TKhXbkcGd",
+  "genesis": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "programData": "CBrYH3fXvg2KtAm9b2JniLBuTxs8k7N4YzACNZuZnjF4",
+  "deploymentSlot": "531081717",
+  "binarySha256": "b3499200776330ee42c15a5d3a99e9de29713ed252517bb2a4526bc6bd8efa61",
+  "upgradeAuthority": "HQriuxumGrczY45BjB96S5ThcnYQ4qe2cYNRFV3Ho3mq",
+  "invoiceAddress": "58NiuDMo5bACMfuA2mjUQz5PgvjftNgAH75VD72dP8Cm",
+  "invoiceNumber": "DEMO-INV-026-20261209",
+  "invoiceId": "66a8f1083a4dd95b29bc17bfac3f7e7d80175c01a7fa16e8e45dc7353152ffb5",
+  "documentHash": "8abdfb9fd4885495980ffdca473aec220e5305aa1293c254911f05171f68178b",
+  "revision": "2",
+  "termsHash": "8f33651e48037293d768192bbeb7d854628f680ea54aeddfcd534d51234fe046",
+  "payer": "HTuRpEfpnRKP7ynwSxc1yhotQrEqe1Y83w7YsgJBEvte",
+  "recipient": "HgRQehVpupL9TepapmbLtNY9uKYThxcsFb4WoS8NExL4",
+  "recipientTokenAccount": "HwC4w9R9nDZ8HWNnNHCg5kL5gaFEfybB2hohhNtp4Uhq",
+  "mint": "28uYGpZNXjzfddHwvWZ8Wv2CJUJXuWdh4YPssZbGqq9m",
+  "asset": "Devnet test token",
+  "amountAtomic": "1255000000",
+  "decimals": 6,
+  "signature": "4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W",
+  "slot": 531082108,
+  "feeLamports": 10000,
+  "blockTime": 1796795039,
+  "balances": {
+    "source": {
+      "beforeAtomic": "1255000000",
+      "afterAtomic": "0",
+      "changeAtomic": "-1255000000"
+    },
+    "recipient": {
+      "beforeAtomic": "0",
+      "afterAtomic": "1255000000",
+      "changeAtomic": "1255000000"
+    }
+  },
+  "explorerUrl": "https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet",
+  "verifiedAt": "2026-12-09T05:44:53.325Z"
+}
