@@ -8,7 +8,7 @@ Solana 기반 기업 간 청구서 승인·지급 검증 프로토타입
 
 **[English](README.md) · 한국어**
 
-<a href="https://payeelock.hkalbertkim.chatgpt.site/"><img alt="Live sample" src="https://img.shields.io/badge/LIVE_SAMPLE-Try_PayeeLock-087F5B?style=for-the-badge"></a>
+<a href="https://payeelock.krako.xyz/"><img alt="Live sample" src="https://img.shields.io/badge/LIVE_SAMPLE-Try_PayeeLock-087F5B?style=for-the-badge"></a>
 <a href="https://hkalbertkim.github.io/payeelock-proof/devnet/"><img alt="Devnet proof" src="https://img.shields.io/badge/DEVNET-View_Proof-9945FF?style=for-the-badge"></a>
 <a href="https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet"><img alt="Explorer finalized" src="https://img.shields.io/badge/EXPLORER-Finalized-14A085?style=for-the-badge"></a>
 
@@ -19,9 +19,9 @@ Solana 기반 기업 간 청구서 승인·지급 검증 프로토타입
 ![Hackathon](https://img.shields.io/badge/Busan-Solana_Hackathon-F59E0B)
 ![Mainnet](https://img.shields.io/badge/Mainnet-Not_enabled-64748B)
 
-<a href="https://payeelock.hkalbertkim.chatgpt.site/"><img src="assets/hero.jpg" width="100%" alt="PayeeLock public sample homepage — fictional invoice"></a>
+<a href="https://payeelock.krako.xyz/"><img src="assets/hero.jpg" width="100%" alt="PayeeLock public sample homepage — fictional invoice"></a>
 
-[서비스 체험](https://payeelock.hkalbertkim.chatgpt.site/) · [Devnet 실증](https://hkalbertkim.github.io/payeelock-proof/devnet/) · [거래 검증](https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet)
+[서비스 체험](https://payeelock.krako.xyz/) · [Devnet 실증](https://hkalbertkim.github.io/payeelock-proof/devnet/) · [거래 검증](https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet)
 
 </div>
 
@@ -51,7 +51,7 @@ Solana 기반 기업 간 청구서 승인·지급 검증 프로토타입
 
 ## 제품 체험
 
-<a href="https://payeelock.hkalbertkim.chatgpt.site/app"><img src="assets/workflow.jpg" alt="PayeeLock sample invoice workspace" width="100%"></a>
+<a href="https://payeelock.krako.xyz/app"><img src="assets/workflow.jpg" alt="PayeeLock sample invoice workspace" width="100%"></a>
 
 청구서 확인 → 승인 → 개정 → 이전 요청 거절 → 재승인 → 지급 결과 및 영수증. 공개 웹은 실제 자금 이동 없이 업무 흐름을 체험하는 샘플입니다.
 
@@ -102,7 +102,7 @@ Solana 기반 기업 간 청구서 승인·지급 검증 프로토타입
 - [무역 서류 PDF](trade-documents.pdf)
 - [로컬 증거 체크섬](SHA256SUMS.txt)
 - [Devnet 개정 증거](devnet/revision-proof.json)
-- [읽기 전용 지갑 기능 조회](https://payeelock.hkalbertkim.chatgpt.site/wallet-check)
+- [읽기 전용 지갑 기능 조회](https://payeelock.krako.xyz/wallet-check)
 
 이 저장소는 검증 자료를 공개합니다. 앱 원본 소스 코드는 포함하지 않습니다. 실제 고객 거래, 모든 거래처 신원 확인, 서비스 외부 지급 보호 및 Mainnet 준비 완료를 주장하지 않습니다. 기록의 주소로 자금을 보내지 마십시오.
 
