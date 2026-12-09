@@ -1,56 +1,117 @@
-# PayeeLock
+<div align="center">
 
-**Pay the approved invoice. Not a changed one.**
+<img src="assets/logo.jpg" alt="PayeeLock" width="250" />
 
-PayeeLock is a Solana-based B2B payment prototype for invoice approval, revision control and payment evidence. Built for the Busan Solana hackathon.
+# Pay the approved invoice. Not a changed one.
 
-[한국어](README.ko.md) · [Live sample application](https://payeelock.hkalbertkim.chatgpt.site/) · [Recorded local proof](https://hkalbertkim.github.io/payeelock-proof/)
+Invoice approval and verifiable B2B settlement on Solana
 
-## Contents
+**English · [한국어](README.ko.md)**
 
-- [How it works](#how-it-works) — the payment workflow
-- [Development status](#development-status) — December 9, 2026
-- [Evidence and limits](#evidence-and-limits) — what has actually been demonstrated
+<a href="https://payeelock.hkalbertkim.chatgpt.site/"><img alt="Live sample" src="https://img.shields.io/badge/LIVE_SAMPLE-Try_PayeeLock-087F5B?style=for-the-badge"></a>
+<a href="https://hkalbertkim.github.io/payeelock-proof/devnet/"><img alt="Devnet proof" src="https://img.shields.io/badge/DEVNET-View_Proof-9945FF?style=for-the-badge"></a>
+<a href="https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet"><img alt="Explorer finalized" src="https://img.shields.io/badge/EXPLORER-Finalized-14A085?style=for-the-badge"></a>
+
+![Solana](https://img.shields.io/badge/Solana-Devnet-9945FF?logo=solana&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-Program-CE422B?logo=rust&logoColor=white)
+![React](https://img.shields.io/badge/React-Web-087EA4?logo=react&logoColor=white)
+![Tests](https://img.shields.io/badge/v7_integration-59%2F59-238636)
+![Hackathon](https://img.shields.io/badge/Busan-Solana_Hackathon-F59E0B)
+![Mainnet](https://img.shields.io/badge/Mainnet-Not_enabled-64748B)
+
+<a href="https://payeelock.hkalbertkim.chatgpt.site/"><img src="assets/hero.jpg" width="100%" alt="PayeeLock public sample homepage — fictional invoice"></a>
+
+[Try the sample](https://payeelock.hkalbertkim.chatgpt.site/) · [Devnet proof](https://hkalbertkim.github.io/payeelock-proof/devnet/) · [Verify transaction](https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet)
+
+</div>
 
 <br />
 
-## How it works
+## Contents
 
-1. Review invoice terms and approve them.
-2. If the recipient or amount changes, invalidate the earlier approval.
-3. Review and approve the revised invoice.
-4. Process the approved payment and retain a receipt.
-5. Reject a repeat payment request for the same paid invoice.
+- [Problem and solution](#problem-and-solution)
+- [Product experience](#product-experience)
+- [Devnet proof](#devnet-proof)
+- [Development status](#development-status)
+- [Evidence and scope](#evidence-and-scope)
 
-The prototype binds payment approval to invoice revision, recipient, token mint, exact amount and document hash. It does not verify every supplier's identity or protect payments made outside PayeeLock.
+<br />
+
+## Problem and solution
+
+If payment details change after invoice approval, the original approval may authorize the wrong payment. PayeeLock binds settlement to the approved invoice revision, recipient, token mint, exact amount and document hash.
+
+| Risk | PayeeLock |
+| --- | --- |
+| Terms change after approval | Invalidate stale approval and require reapproval |
+| Incorrect payment terms | Check approved terms |
+| Repeat payment of the same invoice | Reject an already-paid invoice |
+
+<br />
+
+## Product experience
+
+<a href="https://payeelock.hkalbertkim.chatgpt.site/app"><img src="assets/workflow.jpg" alt="PayeeLock sample invoice workspace" width="100%"></a>
+
+Review → approve → revise → reject stale terms → reapprove → payment result and receipt. The public web application is a sample workflow without real asset movement.
+
+<img src="assets/use-cases.jpg" alt="Illustrative use cases: logistics, operations and finance" width="100%">
+
+Illustrative use cases for freight settlement, contractor payments and finance teams. These are not customer case studies.
+
+<br />
+
+## Devnet proof
+
+**December 9, 2026 — seven actual Solana Devnet transactions finalized**
+
+| Verification | Result |
+| --- | --- |
+| Original invoice | 1,250 TEST |
+| Revised invoice | 1,255 TEST |
+| Stale approval attempt | StaleTerms (RPC simulation) |
+| Final payment | 1,255 TEST — Finalized |
+| Vault / recipient balance change | −1,255 / +1,255 TEST |
+| Duplicate attempt | AlreadyPaid (RPC simulation) |
+
+[All recorded Devnet transactions](https://hkalbertkim.github.io/payeelock-proof/devnet/) · [Finalized receipt](devnet/finalized-receipt.html) · [Solana Explorer transaction](https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet) · [Verification JSON](devnet/verification.json)
+
+The two negative checks were Devnet RPC simulations, not broadcast transactions. This controlled execution used test tokens, not real USDC or Mainnet commercial payments.
 
 <br />
 
 ## Development status
 
-Updated December 9, 2026 (KST), based on recorded project QA.
-
-| Component | Status |
+| Component | Recorded QA result |
 | --- | --- |
-| Public application v7 | Deployed; build and integration checks 59/59 passed |
-| Read-only wallet capability check | Independent checks 11/11 passed |
-| Public sample workflow | 13/13 recorded checks passed |
-| Trade documents | PDF and canonical JSON download checks completed |
-| Korean narrated sample demo | 133 seconds; independent technical media checks 28/28 passed |
-| Local Solana program | Recorded LiteSVM execution available in this repository |
-| Live payment | Not enabled in the public application |
-
-The public sample demonstrates invoice INV-026 changing from 1,250 to 1,255, rejection of the stale approval, reapproval, sample receipt generation and duplicate request rejection. The sample does not move real assets.
+| Public v7 build and integration | 59/59 |
+| Independent read-only wallet capability checks | 11/11 |
+| Public sample workflow | 13/13 |
+| Sample PDF/JSON downloads | Verified |
+| Controlled Devnet execution | 7 finalized transactions |
+| Live payment in public web app | Not integrated |
+| Mainnet | Not executed |
 
 <br />
 
-## Evidence and limits
+## Evidence and scope
 
-- [Recorded local proof](index.html): December 8 execution of the compiled program with SPL Token and ATA programs in LiteSVM. The local test changes 1.000000 to 1.255000 TEST tokens.
-- [File checksums](SHA256SUMS.txt): integrity checks for the published evidence.
-- [Public application](https://payeelock.hkalbertkim.chatgpt.site/): separate interactive sample.
-- [Wallet capability check](https://payeelock.hkalbertkim.chatgpt.site/wallet-check): read-only feature discovery, not proof of signing support or device safety.
+<a href="https://hkalbertkim.github.io/payeelock-proof/"><img src="assets/local-proof.jpg" alt="Recorded local LiteSVM evidence viewer" width="100%"></a>
 
-This repository contains recorded local evidence, not application source code. No independently confirmed public-chain payment receipt is published here. Mainnet payment is not demonstrated. The public sample uses fictional trade documents; its receipts are not on-chain receipts. Do not send funds to addresses in the recorded materials.
+- [Local LiteSVM proof](index.html) — 1.000000 → 1.255000 TEST.
+- [Trade documents PDF](trade-documents.pdf)
+- [Local evidence checksums](SHA256SUMS.txt)
+- [Devnet revision evidence](devnet/revision-proof.json)
+- [Read-only wallet capabilities](https://payeelock.hkalbertkim.chatgpt.site/wallet-check)
 
-Original execution records and canonical document bytes remain unchanged. The evidence viewer is read-only.
+This repository publishes evidence, not the original application source. It does not claim real customer transactions, universal supplier identity verification, protection of payments outside PayeeLock, or Mainnet readiness. Do not send funds to addresses in the evidence.
+
+<br />
+
+<div align="center">
+
+**PayeeLock · Built for Busan Solana Hackathon**
+
+English · [한국어](README.ko.md)
+
+</div>

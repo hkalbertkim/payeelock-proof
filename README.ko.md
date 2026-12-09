@@ -1,56 +1,117 @@
-# PayeeLock
+<div align="center">
 
-**승인한 청구서 그대로 지급합니다.**
+<img src="assets/logo.jpg" alt="PayeeLock" width="250" />
 
-PayeeLock은 부산 Solana 해커톤을 위해 개발한 기업 간 지급 프로토타입입니다. 청구서 승인, 개정 관리, 지급 증거를 연결합니다.
+# 거래처 대금, 확인한 그대로.
 
-[English](README.md) · [공개 샘플 서비스](https://payeelock.hkalbertkim.chatgpt.site/) · [로컬 실증 자료](https://hkalbertkim.github.io/payeelock-proof/)
+Solana 기반 기업 간 청구서 승인·지급 검증 프로토타입
 
-## 목차
+**[English](README.md) · 한국어**
 
-- [작동 방식](#작동-방식) — 지급 업무 흐름
-- [개발 현황](#개발-현황) — 2026년 12월 9일
-- [실증 자료와 한계](#실증-자료와-한계) — 실제 검증 범위
+<a href="https://payeelock.hkalbertkim.chatgpt.site/"><img alt="Live sample" src="https://img.shields.io/badge/LIVE_SAMPLE-Try_PayeeLock-087F5B?style=for-the-badge"></a>
+<a href="https://hkalbertkim.github.io/payeelock-proof/devnet/"><img alt="Devnet proof" src="https://img.shields.io/badge/DEVNET-View_Proof-9945FF?style=for-the-badge"></a>
+<a href="https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet"><img alt="Explorer finalized" src="https://img.shields.io/badge/EXPLORER-Finalized-14A085?style=for-the-badge"></a>
+
+![Solana](https://img.shields.io/badge/Solana-Devnet-9945FF?logo=solana&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-Program-CE422B?logo=rust&logoColor=white)
+![React](https://img.shields.io/badge/React-Web-087EA4?logo=react&logoColor=white)
+![Tests](https://img.shields.io/badge/v7_integration-59%2F59-238636)
+![Hackathon](https://img.shields.io/badge/Busan-Solana_Hackathon-F59E0B)
+![Mainnet](https://img.shields.io/badge/Mainnet-Not_enabled-64748B)
+
+<a href="https://payeelock.hkalbertkim.chatgpt.site/"><img src="assets/hero.jpg" width="100%" alt="PayeeLock public sample homepage — fictional invoice"></a>
+
+[서비스 체험](https://payeelock.hkalbertkim.chatgpt.site/) · [Devnet 실증](https://hkalbertkim.github.io/payeelock-proof/devnet/) · [거래 검증](https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet)
+
+</div>
 
 <br />
 
-## 작동 방식
+## 목차
 
-1. 청구서 내용을 확인하고 승인합니다.
-2. 수취인 또는 금액이 바뀌면 이전 승인을 무효화합니다.
-3. 개정된 청구서를 검토하고 다시 승인합니다.
-4. 승인된 지급을 처리하고 영수증을 보관합니다.
-5. 이미 지급한 동일 청구서의 중복 지급 요청을 거절합니다.
+- [문제와 해결책](#문제와-해결책)
+- [제품 체험](#제품-체험)
+- [Devnet 실증](#devnet-실증)
+- [개발 현황](#개발-현황)
+- [증거와 검증 범위](#증거와-검증-범위)
 
-지급 승인은 청구서 개정 번호, 수취인, 토큰 mint, 정확한 금액 및 문서 해시와 연결됩니다. 모든 거래처의 신원을 보증하거나 서비스 외부 지급까지 보호하지는 않습니다.
+<br />
+
+## 문제와 해결책
+
+청구서 승인 이후 지급 금액이나 수취 정보가 변경되면, 이전 승인이 잘못된 지급으로 이어질 수 있습니다. PayeeLock은 승인된 청구서의 개정 번호, 수취인, 토큰 mint, 정확한 금액 및 문서 해시를 지급 조건과 연결합니다.
+
+| 위험 | PayeeLock |
+| --- | --- |
+| 승인 이후 조건 변경 | 이전 승인 무효화 및 재승인 |
+| 잘못된 지급 조건 | 승인 조건 일치 확인 |
+| 동일 청구서 중복 지급 | 이미 지급된 청구서 차단 |
+
+<br />
+
+## 제품 체험
+
+<a href="https://payeelock.hkalbertkim.chatgpt.site/app"><img src="assets/workflow.jpg" alt="PayeeLock sample invoice workspace" width="100%"></a>
+
+청구서 확인 → 승인 → 개정 → 이전 요청 거절 → 재승인 → 지급 결과 및 영수증. 공개 웹은 실제 자금 이동 없이 업무 흐름을 체험하는 샘플입니다.
+
+<img src="assets/use-cases.jpg" alt="Illustrative use cases: logistics, operations and finance" width="100%">
+
+물류 정산, 외주 대금, 회계·재무팀을 위한 활용 예시입니다. 실제 고객 사례가 아닙니다.
+
+<br />
+
+## Devnet 실증
+
+**2026년 12월 9일 — 실제 Solana Devnet 거래 7건 Finalized**
+
+| 검증 항목 | 결과 |
+| --- | --- |
+| 최초 청구서 | 1,250 TEST |
+| 개정 청구서 | 1,255 TEST |
+| 이전 승인으로 지급 시도 | StaleTerms (RPC 시뮬레이션) |
+| 최종 지급 | 1,255 TEST — Finalized |
+| 금고 / 수취인 잔액 변화 | −1,255 / +1,255 TEST |
+| 중복 지급 시도 | AlreadyPaid (RPC 시뮬레이션) |
+
+[실제 Devnet 거래 전체](https://hkalbertkim.github.io/payeelock-proof/devnet/) · [확정 영수증](devnet/finalized-receipt.html) · [Solana Explorer 거래](https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet) · [검증 JSON](devnet/verification.json)
+
+두 거절 검사는 Devnet RPC 시뮬레이션이며 전송되지 않았습니다. 테스트 토큰을 사용한 통제 실증으로, 실제 USDC나 Mainnet 상업 지급이 아닙니다.
 
 <br />
 
 ## 개발 현황
 
-2026년 12월 9일 KST 기준 개발 검증 기록을 반영했습니다.
-
-| 구성 요소 | 상태 |
+| 항목 | 기록된 검증 결과 |
 | --- | --- |
-| 공개 서비스 v7 | 배포 완료, 빌드·통합 검사 59/59 통과 |
-| 읽기 전용 지갑 기능 조회 | 독립 검사 11/11 통과 |
-| 공개 샘플 업무 흐름 | 기록된 검사 13/13 통과 |
-| 무역 서류 | PDF·canonical JSON 다운로드 검증 완료 |
-| 한국어 내레이션 샘플 영상 | 133초, 독립 미디어 기술 검사 28/28 통과 |
-| 로컬 Solana 프로그램 | LiteSVM 실행 증거 공개 |
-| 실제 지급 | 공개 서비스에서 비활성 |
-
-공개 샘플은 INV-026의 금액을 1,250에서 1,255로 개정하고 이전 승인 거절, 재승인, 샘플 영수증 발행, 중복 요청 거절을 보여 줍니다. 실제 자산은 이동하지 않습니다.
+| 공개 서비스 v7 빌드·통합 | 59/59 |
+| 읽기 전용 지갑 조회 독립 검사 | 11/11 |
+| 공개 샘플 업무 흐름 | 13/13 |
+| 공개 샘플 PDF·JSON 다운로드 | 검증 완료 |
+| Devnet 통제 실증 | 7 finalized transactions |
+| 공개 웹 실거래 연동 | 미연동 |
+| Mainnet | 미실행 |
 
 <br />
 
-## 실증 자료와 한계
+## 증거와 검증 범위
 
-- [로컬 실증 열람](index.html): 12월 8일 실제 컴파일된 프로그램과 SPL Token·ATA 프로그램의 LiteSVM 실행 기록. 로컬 테스트 토큰 1.000000 → 1.255000 TEST.
-- [파일 체크섬](SHA256SUMS.txt): 공개 증거 무결성 확인.
-- [공개 서비스](https://payeelock.hkalbertkim.chatgpt.site/): 별도 인터랙티브 샘플.
-- [지갑 기능 조회](https://payeelock.hkalbertkim.chatgpt.site/wallet-check): 읽기 전용 기능 조회이며 실제 서명 지원이나 기기 안전을 증명하지 않습니다.
+<a href="https://hkalbertkim.github.io/payeelock-proof/"><img src="assets/local-proof.jpg" alt="Recorded local LiteSVM evidence viewer" width="100%"></a>
 
-이 저장소는 로컬 실행 증거를 보관하며 앱 소스 코드를 포함하지 않습니다. 독립적으로 확인된 공개 체인 지급 영수증은 이 저장소에 공개되지 않았습니다. Mainnet 지급은 실증하지 않았습니다. 공개 샘플의 가상 무역 서류와 영수증은 실제 온체인 영수증이 아닙니다. 기록에 포함된 주소로 자금을 보내지 마십시오.
+- [로컬 LiteSVM 실증](index.html) — 1.000000 → 1.255000 TEST.
+- [무역 서류 PDF](trade-documents.pdf)
+- [로컬 증거 체크섬](SHA256SUMS.txt)
+- [Devnet 개정 증거](devnet/revision-proof.json)
+- [읽기 전용 지갑 기능 조회](https://payeelock.hkalbertkim.chatgpt.site/wallet-check)
 
-원본 실행 기록과 canonical 문서 바이트는 그대로 유지됩니다. 증거 열람 페이지는 읽기 전용입니다.
+이 저장소는 검증 자료를 공개합니다. 앱 원본 소스 코드는 포함하지 않습니다. 실제 고객 거래, 모든 거래처 신원 확인, 서비스 외부 지급 보호 및 Mainnet 준비 완료를 주장하지 않습니다. 기록의 주소로 자금을 보내지 마십시오.
+
+<br />
+
+<div align="center">
+
+**PayeeLock · Built for Busan Solana Hackathon**
+
+[English](README.md) · 한국어
+
+</div>
