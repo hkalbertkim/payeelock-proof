@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "network": "solana-devnet",
+  "programId": "58QdqM4FGRad87eAHw1U5rSnyQp1EcKA3d9TKhXbkcGd",
+  "config": {
+    "network": "devnet",
+    "payer": "HTuRpEfpnRKP7ynwSxc1yhotQrEqe1Y83w7YsgJBEvte",
+    "recipient": "HgRQehVpupL9TepapmbLtNY9uKYThxcsFb4WoS8NExL4",
+    "upgradeAuthority": "HQriuxumGrczY45BjB96S5ThcnYQ4qe2cYNRFV3Ho3mq",
+    "mint": "28uYGpZNXjzfddHwvWZ8Wv2CJUJXuWdh4YPssZbGqq9m",
+    "nonceHex": "47d4928b2d5aea9b1f4365c3b198405d5a7dfcdc4eb6ea0c9b4f8e5fee7c1044",
+    "invoiceNumber": "DEMO-INV-026-20261209",
+    "amountR1": "1250000000",
+    "amountR2": "1255000000",
+    "expiresAt": "1796798624"
+  },
+  "planAddresses": {
+    "payer": "HTuRpEfpnRKP7ynwSxc1yhotQrEqe1Y83w7YsgJBEvte",
+    "recipient": "HgRQehVpupL9TepapmbLtNY9uKYThxcsFb4WoS8NExL4",
+    "upgradeAuthority": "HQriuxumGrczY45BjB96S5ThcnYQ4qe2cYNRFV3Ho3mq",
+    "mint": "28uYGpZNXjzfddHwvWZ8Wv2CJUJXuWdh4YPssZbGqq9m",
+    "vault": "5rbqfwFCaGfFdmcgZWa8LXQUqvNfwXDFdTgSGvbpENPN",
+    "invoice": "58NiuDMo5bACMfuA2mjUQz5PgvjftNgAH75VD72dP8Cm",
+    "payerAta": "7DWv3HJj5E1gMHcZJZ5HzE2q7K8RrKfEzcMc5PHFrC46",
+    "source": "Br5wKrENzDfkeRewv389sFNJHHkR3dfgVaFq4zEtT7pc",
+    "destination": "HwC4w9R9nDZ8HWNnNHCg5kL5gaFEfybB2hohhNtp4Uhq"
+  },
+  "documents": [
+    {
+      "revision": "1",
+      "canonicalJson": "{\"amountAtomic\":\"1250000000\",\"binaryBytes\":282832,\"binarySha256\":\"b3499200776330ee42c15a5d3a99e9de29713ed252517bb2a4526bc6bd8efa61\",\"buyer\":\"Atlas Components Trading (fictional)\",\"decimals\":6,\"expiresAt\":\"1796798624\",\"invoiceId\":\"66a8f1083a4dd95b29bc17bfac3f7e7d80175c01a7fa16e8e45dc7353152ffb5\",\"invoiceNumber\":\"DEMO-INV-026-20261209\",\"kind\":\"controlled_settlement_demo\",\"lines\":[{\"amountAtomic\":\"1250000000\",\"description\":\"Controlled demo freight settlement\"}],\"mint\":\"28uYGpZNXjzfddHwvWZ8Wv2CJUJXuWdh4YPssZbGqq9m\",\"network\":\"devnet\",\"notice\":\"FICTIONAL DEMO — NOT A COMMERCIAL OR TAX DOCUMENT\",\"payer\":\"HTuRpEfpnRKP7ynwSxc1yhotQrEqe1Y83w7YsgJBEvte\",\"recipient\":\"HgRQehVpupL9TepapmbLtNY9uKYThxcsFb4WoS8NExL4\",\"recipientTokenAccount\":\"HwC4w9R9nDZ8HWNnNHCg5kL5gaFEfybB2hohhNtp4Uhq\",\"references\":{\"billOfLadingReference\":\"DEMO-INV-026-20261209-BL\",\"purchaseOrder\":\"DEMO-INV-026-20261209-PO\",\"shipment\":\"DEMO-INV-026-20261209-SHP\"},\"revision\":\"1\",\"route\":\"Busan → Singapore\",\"sourceTokenAccount\":\"Br5wKrENzDfkeRewv389sFNJHHkR3dfgVaFq4zEtT7pc\",\"supplier\":\"HarborLink Freight (fictional)\",\"upgradeAuthority\":\"HQriuxumGrczY45BjB96S5ThcnYQ4qe2cYNRFV3Ho3mq\",\"vault\":\"5rbqfwFCaGfFdmcgZWa8LXQUqvNfwXDFdTgSGvbpENPN\"}",
+      "documentHash": "8134c33ca60985a8d6e6c83d52db9bae632754aa19532fb4c47a0f892e6d95e1",
+      "termsHash": "6803f9bedfe152e60a46528368caa010ef54a939420c35fe87dfe2e5e2021f48"
+    },
+    {
+      "revision": "2",
+      "canonicalJson": "{\"amountAtomic\":\"1255000000\",\"binaryBytes\":282832,\"binarySha256\":\"b3499200776330ee42c15a5d3a99e9de29713ed252517bb2a4526bc6bd8efa61\",\"buyer\":\"Atlas Components Trading (fictional)\",\"decimals\":6,\"expiresAt\":\"1796798624\",\"invoiceId\":\"66a8f1083a4dd95b29bc17bfac3f7e7d80175c01a7fa16e8e45dc7353152ffb5\",\"invoiceNumber\":\"DEMO-INV-026-20261209\",\"kind\":\"controlled_settlement_demo\",\"lines\":[{\"amountAtomic\":\"1255000000\",\"description\":\"Revised controlled demo freight settlement\"}],\"mint\":\"28uYGpZNXjzfddHwvWZ8Wv2CJUJXuWdh4YPssZbGqq9m\",\"network\":\"devnet\",\"notice\":\"FICTIONAL DEMO — NOT A COMMERCIAL OR TAX DOCUMENT\",\"payer\":\"HTuRpEfpnRKP7ynwSxc1yhotQrEqe1Y83w7YsgJBEvte\",\"recipient\":\"HgRQehVpupL9TepapmbLtNY9uKYThxcsFb4WoS8NExL4\",\"recipientTokenAccount\":\"HwC4w9R9nDZ8HWNnNHCg5kL5gaFEfybB2hohhNtp4Uhq\",\"references\":{\"billOfLadingReference\":\"DEMO-INV-026-20261209-BL\",\"purchaseOrder\":\"DEMO-INV-026-20261209-PO\",\"shipment\":\"DEMO-INV-026-20261209-SHP\"},\"revision\":\"2\",\"route\":\"Busan → Singapore\",\"sourceTokenAccount\":\"Br5wKrENzDfkeRewv389sFNJHHkR3dfgVaFq4zEtT7pc\",\"supplier\":\"HarborLink Freight (fictional)\",\"upgradeAuthority\":\"HQriuxumGrczY45BjB96S5ThcnYQ4qe2cYNRFV3Ho3mq\",\"vault\":\"5rbqfwFCaGfFdmcgZWa8LXQUqvNfwXDFdTgSGvbpENPN\"}",
+      "documentHash": "8abdfb9fd4885495980ffdca473aec220e5305aa1293c254911f05171f68178b",
+      "termsHash": "8f33651e48037293d768192bbeb7d854628f680ea54aeddfcd534d51234fe046"
+    }
+  ],
+  "initialBalances": {
+    "source": "1255000000",
+    "recipient": "0"
+  },
+  "transactions": {
+    "create": "oubEWe6SEn4ngtHoxJ2cxgCpnnW7NU5AaZ5kBynezemtiCtTn8f9zKjvBpE6WUSr43iazWb68T1HCw6XG5eJqqm",
+    "approveR1Payer": "2z51ZwyR8N1vKh6KVGKvPKRGno2dMqKnx592shXsywpBrxzw6QsuXYMXX1BTMzLDs1sKMVBsyqZM2bvwexbhJL8R",
+    "approveR1Recipient": "32ZYDuGTEqiZpPubebFz3Cjanq3DdogogU37ME2iTfaJyA9T8DT78z5ncEsJJTh6FhasYZvyc7u5W2AgwfhV9NGo",
+    "revise": "277w8Q4YKVafxX6PB1whZiLTBXjC2B5mPFMFmTPm7jf4JpQ3YBKMSju4fJryT8xiJrSEbXi5Z7FoWXFCPSkRc9uF",
+    "approveR2Payer": "3k95LsTZuo18tSsnT5hYRmMM1XHrnob7XpCgHZ2acJrs6t9fEhTW8kghnLH4XZCXAjVXqZF3cDeamNJzyijnRXN6",
+    "approveR2Recipient": "4WCgQWLXu3qLe6yzVccfXTyLxxKMKjyEbueaXHCsY7NNKdKbVNK6wM3M5wXFUkF1fdr6Wi42c4LityEQc5baS3Jp",
+    "pay": "4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W"
+  },
+  "states": {
+    "created": {
+      "revision": "1",
+      "amount": "1250000000",
+      "termsHash": "6803f9bedfe152e60a46528368caa010ef54a939420c35fe87dfe2e5e2021f48",
+      "documentHash": "8134c33ca60985a8d6e6c83d52db9bae632754aa19532fb4c47a0f892e6d95e1",
+      "payerApproved": false,
+      "recipientApproved": false,
+      "paid": false
+    },
+    "r1Approved": {
+      "revision": "1",
+      "amount": "1250000000",
+      "termsHash": "6803f9bedfe152e60a46528368caa010ef54a939420c35fe87dfe2e5e2021f48",
+      "documentHash": "8134c33ca60985a8d6e6c83d52db9bae632754aa19532fb4c47a0f892e6d95e1",
+      "payerApproved": true,
+      "recipientApproved": true,
+      "paid": false
+    },
+    "revised": {
+      "revision": "2",
+      "amount": "1255000000",
+      "termsHash": "8f33651e48037293d768192bbeb7d854628f680ea54aeddfcd534d51234fe046",
+      "documentHash": "8abdfb9fd4885495980ffdca473aec220e5305aa1293c254911f05171f68178b",
+      "payerApproved": false,
+      "recipientApproved": false,
+      "paid": false
+    },
+    "r2Approved": {
+      "revision": "2",
+      "amount": "1255000000",
+      "termsHash": "8f33651e48037293d768192bbeb7d854628f680ea54aeddfcd534d51234fe046",
+      "documentHash": "8abdfb9fd4885495980ffdca473aec220e5305aa1293c254911f05171f68178b",
+      "payerApproved": true,
+      "recipientApproved": true,
+      "paid": false
+    },
+    "paid": {
+      "revision": "2",
+      "amount": "1255000000",
+      "termsHash": "8f33651e48037293d768192bbeb7d854628f680ea54aeddfcd534d51234fe046",
+      "documentHash": "8abdfb9fd4885495980ffdca473aec220e5305aa1293c254911f05171f68178b",
+      "payerApproved": true,
+      "recipientApproved": true,
+      "paid": true
+    }
+  },
+  "negativeChecks": {
+    "staleR1": {
+      "mode": "devnet_rpc_simulation",
+      "broadcast": false,
+      "expectedError": "StaleTerms",
+      "error": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6002
+          }
+        ]
+      },
+      "logs": [
+        "Program 58QdqM4FGRad87eAHw1U5rSnyQp1EcKA3d9TKhXbkcGd invoke [1]",
+        "Program log: Instruction: Pay",
+        "Program log: AnchorError thrown in src/lib.rs:154. Error Code: StaleTerms. Error Number: 6002. Error Message: The approved revision or terms changed.",
+        "Program 58QdqM4FGRad87eAHw1U5rSnyQp1EcKA3d9TKhXbkcGd consumed 11031 of 200000 compute units",
+        "Program 58QdqM4FGRad87eAHw1U5rSnyQp1EcKA3d9TKhXbkcGd failed: custom program error: 0x1772"
+      ],
+      "before": {
+        "source": "1255000000",
+        "recipient": "0"
+      },
+      "after": {
+        "source": "1255000000",
+        "recipient": "0"
+      }
+    },
+    "duplicateR2": {
+      "mode": "devnet_rpc_simulation",
+      "broadcast": false,
+      "expectedError": "AlreadyPaid",
+      "error": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6000
+          }
+        ]
+      },
+      "logs": [
+        "Program 58QdqM4FGRad87eAHw1U5rSnyQp1EcKA3d9TKhXbkcGd invoke [1]",
+        "Program log: Instruction: Pay",
+        "Program log: AnchorError thrown in src/lib.rs:152. Error Code: AlreadyPaid. Error Number: 6000. Error Message: The invoice was already paid.",
+        "Program 58QdqM4FGRad87eAHw1U5rSnyQp1EcKA3d9TKhXbkcGd consumed 11014 of 200000 compute units",
+        "Program 58QdqM4FGRad87eAHw1U5rSnyQp1EcKA3d9TKhXbkcGd failed: custom program error: 0x1770"
+      ],
+      "before": {
+        "source": "0",
+        "recipient": "1255000000"
+      },
+      "after": {
+        "source": "0",
+        "recipient": "1255000000"
+      }
+    }
+  },
+  "status": "verified-complete",
+  "controlledTestActors": true,
+  "productionFunds": false,
+  "clientReceipt": {
+    "schemaVersion": 1,
+    "mode": "devnet",
+    "evidence": "solana_finalized_transaction",
+    "status": "finalized",
+    "network": "solana-devnet",
+    "genesisHash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+    "programId": "58QdqM4FGRad87eAHw1U5rSnyQp1EcKA3d9TKhXbkcGd",
+    "invoiceAddress": "58NiuDMo5bACMfuA2mjUQz5PgvjftNgAH75VD72dP8Cm",
+    "revision": "2",
+    "termsHash": "8f33651e48037293d768192bbeb7d854628f680ea54aeddfcd534d51234fe046",
+    "documentHash": "8abdfb9fd4885495980ffdca473aec220e5305aa1293c254911f05171f68178b",
+    "amountAtomic": "1255000000",
+    "decimals": 6,
+    "asset": "PayeeLock test token",
+    "mint": "28uYGpZNXjzfddHwvWZ8Wv2CJUJXuWdh4YPssZbGqq9m",
+    "recipientAddress": "HgRQehVpupL9TepapmbLtNY9uKYThxcsFb4WoS8NExL4",
+    "recipientTokenAccount": "HwC4w9R9nDZ8HWNnNHCg5kL5gaFEfybB2hohhNtp4Uhq",
+    "vault": "5rbqfwFCaGfFdmcgZWa8LXQUqvNfwXDFdTgSGvbpENPN",
+    "signature": "4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W",
+    "explorerUrl": "https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet",
+    "slot": 531082108,
+    "blockTime": 1796795039,
+    "metaErr": null,
+    "feeLamports": 10000,
+    "balances": {
+      "source": {
+        "beforeAtomic": "1255000000",
+        "afterAtomic": "0",
+        "changeAtomic": "-1255000000"
+      },
+      "recipient": {
+        "beforeAtomic": "0",
+        "afterAtomic": "1255000000",
+        "changeAtomic": "1255000000"
+      }
+    },
+    "payerApproved": true,
+    "recipientApproved": true,
+    "paid": true,
+    "controlledTestActors": true,
+    "productionFunds": false,
+    "verifiedAt": "2026-12-09T05:44:00.729Z",
+    "note": "새 테스트 서명자 두 명과 자체 발행한 Devnet 테스트 토큰의 실제 거래입니다. USDC나 실제 사업 대금이 아닙니다."
+  },
+  "finalBalances": {
+    "source": "0",
+    "recipient": "1255000000"
+  },
+  "independentReceipt": {
+    "schemaVersion": 1,
+    "kind": "controlled_demo_payment_evidence",
+    "notice": "FICTIONAL DEMO — NOT A COMMERCIAL OR TAX DOCUMENT",
+    "network": "devnet",
+    "status": "finalized",
+    "programId": "58QdqM4FGRad87eAHw1U5rSnyQp1EcKA3d9TKhXbkcGd",
+    "genesis": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+    "programData": "CBrYH3fXvg2KtAm9b2JniLBuTxs8k7N4YzACNZuZnjF4",
+    "deploymentSlot": "531081717",
+    "binarySha256": "b3499200776330ee42c15a5d3a99e9de29713ed252517bb2a4526bc6bd8efa61",
+    "upgradeAuthority": "HQriuxumGrczY45BjB96S5ThcnYQ4qe2cYNRFV3Ho3mq",
+    "invoiceAddress": "58NiuDMo5bACMfuA2mjUQz5PgvjftNgAH75VD72dP8Cm",
+    "invoiceNumber": "DEMO-INV-026-20261209",
+    "invoiceId": "66a8f1083a4dd95b29bc17bfac3f7e7d80175c01a7fa16e8e45dc7353152ffb5",
+    "documentHash": "8abdfb9fd4885495980ffdca473aec220e5305aa1293c254911f05171f68178b",
+    "revision": "2",
+    "termsHash": "8f33651e48037293d768192bbeb7d854628f680ea54aeddfcd534d51234fe046",
+    "payer": "HTuRpEfpnRKP7ynwSxc1yhotQrEqe1Y83w7YsgJBEvte",
+    "recipient": "HgRQehVpupL9TepapmbLtNY9uKYThxcsFb4WoS8NExL4",
+    "recipientTokenAccount": "HwC4w9R9nDZ8HWNnNHCg5kL5gaFEfybB2hohhNtp4Uhq",
+    "mint": "28uYGpZNXjzfddHwvWZ8Wv2CJUJXuWdh4YPssZbGqq9m",
+    "asset": "Devnet test token",
+    "amountAtomic": "1255000000",
+    "decimals": 6,
+    "signature": "4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W",
+    "slot": 531082108,
+    "feeLamports": 10000,
+    "blockTime": 1796795039,
+    "balances": {
+      "source": {
+        "beforeAtomic": "1255000000",
+        "afterAtomic": "0",
+        "changeAtomic": "-1255000000"
+      },
+      "recipient": {
+        "beforeAtomic": "0",
+        "afterAtomic": "1255000000",
+        "changeAtomic": "1255000000"
+      }
+    },
+    "explorerUrl": "https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet",
+    "verifiedAt": "2026-12-09T05:44:07.676Z"
+  }
+}
