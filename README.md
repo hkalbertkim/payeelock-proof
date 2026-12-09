@@ -8,7 +8,7 @@ Invoice approval and verifiable B2B settlement on Solana
 
 **English · [한국어](README.ko.md)**
 
-<a href="https://payeelock.hkalbertkim.chatgpt.site/"><img alt="Live sample" src="https://img.shields.io/badge/LIVE_SAMPLE-Try_PayeeLock-087F5B?style=for-the-badge"></a>
+<a href="https://payeelock.krako.xyz/"><img alt="Live sample" src="https://img.shields.io/badge/LIVE_SAMPLE-Try_PayeeLock-087F5B?style=for-the-badge"></a>
 <a href="https://hkalbertkim.github.io/payeelock-proof/devnet/"><img alt="Devnet proof" src="https://img.shields.io/badge/DEVNET-View_Proof-9945FF?style=for-the-badge"></a>
 <a href="https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet"><img alt="Explorer finalized" src="https://img.shields.io/badge/EXPLORER-Finalized-14A085?style=for-the-badge"></a>
 
@@ -19,9 +19,9 @@ Invoice approval and verifiable B2B settlement on Solana
 ![Hackathon](https://img.shields.io/badge/Busan-Solana_Hackathon-F59E0B)
 ![Mainnet](https://img.shields.io/badge/Mainnet-Not_enabled-64748B)
 
-<a href="https://payeelock.hkalbertkim.chatgpt.site/"><img src="assets/hero.jpg" width="100%" alt="PayeeLock public sample homepage — fictional invoice"></a>
+<a href="https://payeelock.krako.xyz/"><img src="assets/hero.jpg" width="100%" alt="PayeeLock public sample homepage — fictional invoice"></a>
 
-[Try the sample](https://payeelock.hkalbertkim.chatgpt.site/) · [Devnet proof](https://hkalbertkim.github.io/payeelock-proof/devnet/) · [Verify transaction](https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet)
+[Try the sample](https://payeelock.krako.xyz/) · [Devnet proof](https://hkalbertkim.github.io/payeelock-proof/devnet/) · [Verify transaction](https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet)
 
 </div>
 
@@ -51,7 +51,7 @@ If payment details change after invoice approval, the original approval may auth
 
 ## Product experience
 
-<a href="https://payeelock.hkalbertkim.chatgpt.site/app"><img src="assets/workflow.jpg" alt="PayeeLock sample invoice workspace" width="100%"></a>
+<a href="https://payeelock.krako.xyz/app"><img src="assets/workflow.jpg" alt="PayeeLock sample invoice workspace" width="100%"></a>
 
 Review → approve → revise → reject stale terms → reapprove → payment result and receipt. The public web application is a sample workflow without real asset movement.
 
@@ -102,7 +102,7 @@ The two negative checks were Devnet RPC simulations, not broadcast transactions.
 - [Trade documents PDF](trade-documents.pdf)
 - [Local evidence checksums](SHA256SUMS.txt)
 - [Devnet revision evidence](devnet/revision-proof.json)
-- [Read-only wallet capabilities](https://payeelock.hkalbertkim.chatgpt.site/wallet-check)
+- [Read-only wallet capabilities](https://payeelock.krako.xyz/wallet-check)
 
 This repository publishes evidence, not the original application source. It does not claim real customer transactions, universal supplier identity verification, protection of payments outside PayeeLock, or Mainnet readiness. Do not send funds to addresses in the evidence.
 
