@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.jpg" alt="PayeeLock" width="460" />
+<a href="https://payeelock.krako.xyz/"><img src="assets/payeelock-banner.webp" alt="PayeeLock — Approved-Invoice Settlement Control on Solana" width="100%" /></a>
 
 <h1 align="center">PayeeLock</h1>
 
