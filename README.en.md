@@ -21,8 +21,6 @@ Invoice approval and verifiable B2B settlement on Solana
 ![Hackathon](https://img.shields.io/badge/Busan-Solana_Hackathon-F59E0B)
 ![Mainnet](https://img.shields.io/badge/Mainnet-Not_enabled-64748B)
 
-<a href="https://payeelock.krako.xyz/"><img src="assets/hero.jpg" width="100%" alt="PayeeLock public sample homepage — fictional invoice"></a>
-
 [Try the sample](https://payeelock.krako.xyz/) · [Devnet proof](https://hkalbertkim.github.io/payeelock-proof/devnet/) · [Verify transaction](https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet)
 
 </div>
@@ -31,7 +29,9 @@ Invoice approval and verifiable B2B settlement on Solana
 
 ## Contents
 
-- [Problem and solution](#problem-and-solution)
+- [What is PayeeLock?](#what-is-payeelock) — Product overview
+- [Problem and solution](#problem-and-solution) — Payment risk after approval
+- [How PayeeLock works](#how-payeelock-works) — Sample workflow and Devnet proof
 - [Product experience](#product-experience)
 - [Devnet proof](#devnet-proof)
 - [Development status](#development-status)
@@ -39,15 +39,37 @@ Invoice approval and verifiable B2B settlement on Solana
 
 <br />
 
+## What is PayeeLock?
+
+**PayeeLock is a Solana-based B2B payment verification prototype that checks approved invoice terms again at payment time.**
+
+It helps finance and operations teams review invoices and track approvals, revisions and payment records. Changed terms require reapproval. PayeeLock rejects repeat payments for the same recorded invoice.
+
+The public web app lets visitors try the workflow with sample data. A separate Solana Devnet proof records actual test-token payments.
+
+<br />
+
 ## Problem and solution
 
-If payment details change after invoice approval, the original approval may authorize the wrong payment. PayeeLock binds settlement to the approved invoice revision, recipient, token mint, exact amount and document hash.
+If the amount or recipient changes after approval, the payment can differ from the invoice that was approved. Teams can also accidentally pay the same invoice twice.
+
+PayeeLock checks the approved revision, recipient, token mint, exact amount and document hash at payment time. Changed terms require reapproval.
 
 | Risk | PayeeLock |
 | --- | --- |
 | Terms change after approval | Invalidate stale approval and require reapproval |
 | Incorrect payment terms | Check approved terms |
 | Repeat payment of the same invoice | Reject an already-paid invoice |
+
+<br />
+
+## How PayeeLock works
+
+The public web app lets visitors try invoice approval, revisions and sample receipts. The separate Devnet proof verifies payer and recipient approvals, test-token payment and transaction records.
+
+[![How PayeeLock works: sample invoice review, approval and receipt; separate Devnet approvals, terms verification and test-token payment](assets/payeelock-workflow-en.png)](assets/payeelock-workflow-en.png)
+
+*The public sample and Devnet proof are currently separate. Click the image to view it at full size.*
 
 <br />
 

@@ -21,8 +21,6 @@ Solana 기반 기업 간 청구서 승인·지급 검증 프로토타입
 ![Hackathon](https://img.shields.io/badge/Busan-Solana_Hackathon-F59E0B)
 ![Mainnet](https://img.shields.io/badge/Mainnet-Not_enabled-64748B)
 
-<a href="https://payeelock.krako.xyz/"><img src="assets/hero.jpg" width="100%" alt="PayeeLock public sample homepage — fictional invoice"></a>
-
 [서비스 체험](https://payeelock.krako.xyz/) · [Devnet 실증](https://hkalbertkim.github.io/payeelock-proof/devnet/) · [거래 검증](https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet)
 
 </div>
@@ -31,7 +29,9 @@ Solana 기반 기업 간 청구서 승인·지급 검증 프로토타입
 
 ## 목차
 
-- [문제와 해결책](#문제와-해결책)
+- [PayeeLock은 무엇인가?](#payeelock은-무엇인가) — 제품 소개
+- [문제와 해결책](#문제와-해결책) — 승인 이후의 지급 위험
+- [작동 흐름](#작동-흐름) — 샘플 체험과 Devnet 실증
 - [제품 체험](#제품-체험)
 - [Devnet 실증](#devnet-실증)
 - [개발 현황](#개발-현황)
@@ -39,15 +39,37 @@ Solana 기반 기업 간 청구서 승인·지급 검증 프로토타입
 
 <br />
 
+## PayeeLock은 무엇인가?
+
+**PayeeLock은 승인한 청구서의 지급 조건을 실제 지급 시점에 다시 확인하는 Solana 기반 B2B 지급 검증 프로토타입입니다.**
+
+기업의 재무·운영 담당자가 청구서를 확인하고 승인·개정·지급 기록을 관리하도록 돕습니다. 청구서 내용이 바뀌면 다시 승인을 받아야 합니다. PayeeLock에 등록된 같은 청구서의 중복 지급도 막습니다.
+
+공개 웹앱에서는 샘플 데이터로 업무 흐름을 체험할 수 있습니다. 실제 테스트 토큰 지급은 별도의 Solana Devnet 실증 기록으로 확인할 수 있습니다.
+
+<br />
+
 ## 문제와 해결책
 
-청구서 승인 이후 지급 금액이나 수취 정보가 변경되면, 이전 승인이 잘못된 지급으로 이어질 수 있습니다. PayeeLock은 승인된 청구서의 개정 번호, 수취인, 토큰 mint, 정확한 금액 및 문서 해시를 지급 조건과 연결합니다.
+청구서를 승인한 뒤 금액이나 수취인이 바뀌면, 승인한 내용과 실제 지급이 달라질 수 있습니다. 같은 청구서를 두 번 지급하는 실수도 발생할 수 있습니다.
+
+PayeeLock은 승인된 개정 번호, 수취인, 토큰 식별자(mint), 정확한 금액, 문서 해시를 지급 시점에 확인합니다. 조건이 바뀌면 다시 승인을 받아야 합니다.
 
 | 위험 | PayeeLock |
 | --- | --- |
 | 승인 이후 조건 변경 | 이전 승인 무효화 및 재승인 |
 | 잘못된 지급 조건 | 승인 조건 일치 확인 |
 | 동일 청구서 중복 지급 | 이미 지급된 청구서 차단 |
+
+<br />
+
+## 작동 흐름
+
+공개 웹앱은 샘플 청구서의 승인·개정과 영수증 발급을 체험하는 공간입니다. 별도의 Devnet 실증에서는 지급자와 수취인의 승인, 테스트 토큰 지급, 거래 기록을 검증합니다.
+
+[![PayeeLock 작동 흐름: 공개 샘플의 청구서 확인·승인·영수증과 별도 Devnet의 양측 승인·조건 검증·테스트 토큰 지급](assets/payeelock-workflow.png)](assets/payeelock-workflow.png)
+
+*공개 샘플과 Devnet 실증은 현재 분리되어 있습니다. 이미지를 클릭하면 크게 볼 수 있습니다.*
 
 <br />
 
