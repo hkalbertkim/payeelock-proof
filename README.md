@@ -10,10 +10,6 @@ Solana 기반 기업 간 청구서 승인·지급 검증 프로토타입
 
 **한국어 | [English →](README.en.md)**
 
-<a href="https://payeelock.krako.xyz/"><img alt="Live sample" src="https://img.shields.io/badge/LIVE_SAMPLE-Try_PayeeLock-087F5B?style=for-the-badge"></a>
-<a href="https://hkalbertkim.github.io/payeelock-proof/devnet/"><img alt="Devnet proof" src="https://img.shields.io/badge/DEVNET-View_Proof-9945FF?style=for-the-badge"></a>
-<a href="https://explorer.solana.com/tx/4pzZWYcjwYKXonipXTEPxxgQttmmUzKyi5QJLicTA6JdzmizHHd2ztk9ueP9vVLFcrhoykZs8iDd6QQKudB3hu1W?cluster=devnet"><img alt="Explorer finalized" src="https://img.shields.io/badge/EXPLORER-Finalized-14A085?style=for-the-badge"></a>
-
 ![Solana](https://img.shields.io/badge/Solana-Devnet-9945FF?logo=solana&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-Program-CE422B?logo=rust&logoColor=white)
 ![React](https://img.shields.io/badge/React-Web-087EA4?logo=react&logoColor=white)
